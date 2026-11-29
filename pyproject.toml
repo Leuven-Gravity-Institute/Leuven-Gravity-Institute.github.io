@@ -18,7 +18,7 @@ classifiers = [
 ]
 requires-python = ">=3.12"
 dependencies = [
-  "typer>=0.29.2",
+  "typer>=0.29.3",
   "jinja2>=3.1.6",
   "pyyaml>=6.0.4",
   "jsonschema>=4.26.0",
@@ -29,7 +29,7 @@ dynamic = ["version"]
 [dependency-groups]
 dev = [
   "ruff>=0.17.6",
-  "prek>=0.5.11",
+  "prek>=0.5.12",
   "pytest-github-actions-annotate-failures>=0.4.2",
   "pytest-cov>=7.1.0",
   "pytest-mock>=3.17.0",
