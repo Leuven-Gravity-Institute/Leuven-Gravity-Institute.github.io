@@ -24,32 +24,299 @@
 items:
 - include: true
   highlight: false
-  title: Search for Compact Binary Coalescences with Sub-solar Mass Components in Data from the Second Part of LIGO-Virgo-KAGRA's
-    Fourth Observing Run
+  title: 'Directional Search for Persistent Gravitational Waves: Updated Results from the Fourth Observing Run of the LIGO-Virgo-KAGRA
+    Collaboration Using Data from April 2024 to April 2025'
   authors:
   - A.G. Abac et al. (incl. **T.G.F. Li**, **M. Wils**, **I.C.F. Wong**)
-  venue: arXiv:2610.20276
+  venue: arXiv:2612.32267
   year: 2026
-  date: '2026-10-14'
+  date: '2026-12-19'
   type: preprint
-  arxiv: '2610.20276'
-  key: arxiv:2610.20276
+  arxiv: '2612.32267'
+  key: arxiv:2612.32267
   source: inspire
   members:
   - isaac-wong
   - milan-wils
   - tjonnie-li
-  author_count: 1816
+  author_count: 1805
   collaboration: true
   links:
   - label: arXiv
-    url: https://arxiv.org/abs/2610.20276
+    url: https://arxiv.org/abs/2612.32267
   - label: INSPIRE
-    url: https://inspirehep.net/literature/3215238
+    url: https://inspirehep.net/literature/3246318
   collaborations:
   - LIGO Scientific
   - VIRGO
   - KAGRA
+- include: true
+  highlight: false
+  title: What's the speed limit for classical gravitational wave inference?
+  authors:
+  - James Alvey
+  - Lawrence Berry
+  - Chiara Cecchini
+  - Robin Chan
+  - Iman Faisal
+  - Will Handley
+  - Toby Lovick
+  - Harsh Narola
+  - Thomas C.K. Ng
+  - Mauro Pieroni
+  - Metha Prathaban
+  - Nikhil Sarin
+  - Farah Wallauer
+  - '**Isaac C.F. Wong**'
+  - Thibeau Wouters
+  - David Yallup
+  venue: arXiv:2612.28780
+  year: 2026
+  date: '2026-12-17'
+  type: preprint
+  arxiv: '2612.28780'
+  key: arxiv:2612.28780
+  source: inspire
+  members:
+  - isaac-wong
+  author_count: 16
+  collaboration: false
+  links:
+  - label: arXiv
+    url: https://arxiv.org/abs/2612.28780
+  - label: INSPIRE
+    url: https://inspirehep.net/literature/3244975
+- include: true
+  highlight: false
+  title: 'GWTC-6.0: Methods for Identifying and Characterizing Gravitational-wave Transients'
+  authors:
+  - None Abac et al. (incl. **Isaac C. F. Wong**, **Milan Wils**)
+  venue: arXiv:2612.29074
+  year: 2026
+  date: '2026-12-15'
+  type: preprint
+  arxiv: '2612.29074'
+  key: arxiv:2612.29074
+  source: inspire
+  members:
+  - isaac-wong
+  - milan-wils
+  author_count: 1790
+  collaboration: true
+  links:
+  - label: arXiv
+    url: https://arxiv.org/abs/2612.29074
+  - label: INSPIRE
+    url: https://inspirehep.net/literature/3245546
+  collaborations:
+  - LIGO Scientific
+  - VIRGO
+  - KAGRA
+- include: true
+  highlight: false
+  title: 'GWTC-6.0: An Introduction to Version 6.0 of the Gravitational-Wave Transient Catalog'
+  authors:
+  - None Abac et al. (incl. **Isaac C. F. Wong**, **Milan Wils**)
+  venue: arXiv:2612.29073
+  year: 2026
+  date: '2026-12-14'
+  type: preprint
+  arxiv: '2612.29073'
+  key: arxiv:2612.29073
+  source: inspire
+  members:
+  - isaac-wong
+  - milan-wils
+  author_count: 1789
+  collaboration: true
+  links:
+  - label: arXiv
+    url: https://arxiv.org/abs/2612.29073
+  - label: INSPIRE
+    url: https://inspirehep.net/literature/3245021
+  collaborations:
+  - LIGO Scientific
+  - VIRGO
+  - KAGRA
+- include: true
+  highlight: false
+  title: Accelerating Bayesian inference of GWTC-4.0 with GPU-native samplers
+  authors:
+  - Thomas C.K. Ng
+  - Robin Chan
+  - Thibeau Wouters
+  - Metha Prathaban
+  - Samson H.W. Leong
+  - Ben Y.O. Xu
+  - Charmaine Wong
+  - Harsh Narola
+  - '**Isaac C.F. Wong**'
+  - James Alvey
+  - David Yallup
+  - Fabian Gittins
+  - Peter T.H. Pang
+  - Kaze W.K. Wong
+  - Justin Janquart
+  - Chris Van Den Broeck
+  venue: arXiv:2612.06190
+  year: 2026
+  date: '2026-12-03'
+  type: preprint
+  arxiv: '2612.06190'
+  key: arxiv:2612.06190
+  source: inspire
+  members:
+  - isaac-wong
+  author_count: 16
+  collaboration: false
+  links:
+  - label: arXiv
+    url: https://arxiv.org/abs/2612.06190
+  - label: INSPIRE
+    url: https://inspirehep.net/literature/3237567
+- include: true
+  highlight: false
+  title: 'gwmock: A composable Python ecosystem for gravitational-wave mock data challenges'
+  authors:
+  - '**Isaac C.F. Wong**'
+  - '**Francesco Cireddu**'
+  - Robin Chan
+  - Hanna Stróżyk
+  - Justin Janquart
+  venue: arXiv:2612.01348
+  year: 2026
+  date: '2026-12-01'
+  type: preprint
+  arxiv: '2612.01348'
+  url: https://openalex.org/W7242341304
+  key: arxiv:2612.01348
+  source: inspire
+  members:
+  - francesco-cireddu
+  - isaac-wong
+  author_count: 5
+  collaboration: false
+  links:
+  - label: arXiv
+    url: https://arxiv.org/abs/2612.01348
+  - label: INSPIRE
+    url: https://inspirehep.net/literature/3236355
+- include: true
+  highlight: false
+  title: On the evidence of lensing in GW231123
+  authors:
+  - Anna Liu
+  - Mick Wright
+  - Jef Heynen
+  - Eungwang Seo
+  - '**Isaac C.F. Wong**'
+  - Disha Hegde
+  - Laura E. Uronen
+  - Harsh Narola
+  - Chris Van Den Broeck
+  - Martin Hendry
+  - '**Tjonnie G.F. Li**'
+  - Otto A. Hannuksela
+  - Justin Janquart
+  venue: arXiv:2611.31389
+  year: 2026
+  date: '2026-11-23'
+  type: preprint
+  arxiv: '2611.31389'
+  key: arxiv:2611.31389
+  source: inspire
+  members:
+  - isaac-wong
+  - tjonnie-li
+  author_count: 13
+  collaboration: false
+  links:
+  - label: arXiv
+    url: https://arxiv.org/abs/2611.31389
+  - label: INSPIRE
+    url: https://inspirehep.net/literature/3233440
+- include: true
+  highlight: false
+  title: Constraints on ultralight bosons from merging binary and remnant black holes observed during the second and third
+    parts of the fourth LIGO-Virgo-KAGRA observing run
+  authors:
+  - A. G. Abac et al. (incl. **T. G. F. Li**, **M. Wils**, **I. C. F. Wong**)
+  venue: Physical Review D 114, 103025 (2026)
+  year: 2026
+  date: '2026-11-12'
+  type: journal
+  doi: 10.1103/dgjv-chmt
+  arxiv: '2608.11620'
+  url: http://inspirehep.net/record/3190356
+  key: doi:10.1103/dgjv-chmt
+  source: orcid
+  members:
+  - isaac-wong
+  - milan-wils
+  - tjonnie-li
+  author_count: 1820
+  collaboration: true
+  links:
+  - label: DOI
+    url: https://doi.org/10.1103/dgjv-chmt
+  - label: arXiv
+    url: https://arxiv.org/abs/2608.11620
+  - label: INSPIRE
+    url: https://inspirehep.net/literature/3190356
+  collaborations:
+  - LIGO Scientific Collaboration, Virgo Collaboration, and KAGRA Collaboration
+- include: true
+  highlight: false
+  title: Spingarn’s method and progressive decoupling beyond elicitable monotonicity
+  authors:
+  - '**Brecht Evens**'
+  - Puya Latafat
+  - Panagiotis Patrinos
+  venue: Computational Optimization and Applications 95, 777-817 (2026)
+  year: 2026
+  date: 2026-11
+  type: journal
+  doi: 10.1007/s10589-026-00812-1
+  arxiv: '2504.00836'
+  url: https://doi.org/10.1007/s10589-026-00812-1
+  key: doi:10.1007/s10589-026-00812-1
+  source: orcid
+  members:
+  - brecht-evens
+  author_count: 3
+  collaboration: false
+  links:
+  - label: DOI
+    url: https://doi.org/10.1007/s10589-026-00812-1
+  - label: arXiv
+    url: https://arxiv.org/abs/2504.00836
+- include: true
+  highlight: false
+  title: Three-flavor neutrino Boltzmann transport and flavor instabilities in long-lived neutron-star merger remnants
+  authors:
+  - Harry Ho-Yin Ng
+  - Jiabao Liu
+  - '**Arthur Offermans**'
+  - Shoichi Yamada
+  - Elias R. Most
+  - Luciano Rezzolla
+  venue: arXiv:2610.36486
+  year: 2026
+  date: '2026-10-27'
+  type: preprint
+  arxiv: '2610.36486'
+  url: https://openalex.org/W7224106294
+  key: arxiv:2610.36486
+  source: inspire
+  members:
+  - arthur-offermans
+  author_count: 6
+  collaboration: false
+  links:
+  - label: arXiv
+    url: https://arxiv.org/abs/2610.36486
+  - label: INSPIRE
+    url: https://inspirehep.net/literature/3219386
 - include: true
   highlight: false
   title: 'A Multidimensional General-Relativistic Boltzmann Solver for Neutrino Transport: Implementation, Discretization
@@ -102,57 +369,27 @@ items:
     url: https://inspirehep.net/literature/3202019
 - include: true
   highlight: false
-  title: Spingarn’s method and progressive decoupling beyond elicitable monotonicity
+  title: Probabilistic Numerics for Hamiltonian Dynamics
   authors:
-  - '**Brecht Evens**'
-  - Puya Latafat
-  - Panagiotis Patrinos
-  venue: Computational Optimization and Applications (2026)
+  - Frederik De Ceuster
+  - '**Tom Colemont**'
+  - Mathias Van Gompel
+  - '**Tjonnie G. F. Li**'
+  venue: Proceedings of Machine Learning Research, 39 (2026)
   year: 2026
-  date: '2026-08-27'
-  type: journal
-  doi: 10.1007/s10589-026-00812-1
-  arxiv: '2504.00836'
-  url: https://doi.org/10.1007/s10589-026-00812-1
-  key: doi:10.1007/s10589-026-00812-1
-  source: orcid
+  date: '2026-08-21'
+  type: conference
+  url: https://openalex.org/W7238711206
+  key: title:probabilistic-numerics-for-hamiltonian-dynamics
+  source: openalex
   members:
-  - brecht-evens
-  author_count: 3
+  - tjonnie-li
+  - tom-colemont
+  author_count: 4
   collaboration: false
   links:
-  - label: DOI
-    url: https://doi.org/10.1007/s10589-026-00812-1
-  - label: arXiv
-    url: https://arxiv.org/abs/2504.00836
-- include: true
-  highlight: false
-  title: Updated Upper Limits on the Isotropic Gravitational-Wave Background from LIGO, Virgo, and KAGRA Data through April
-    2025
-  authors:
-  - A.G. Abac et al. (incl. **T.G.F. Li**, **M. Wils**, **I.C.F. Wong**)
-  venue: arXiv:2608.23477
-  year: 2026
-  date: '2026-08-24'
-  type: preprint
-  arxiv: '2608.23477'
-  key: arxiv:2608.23477
-  source: inspire
-  members:
-  - isaac-wong
-  - milan-wils
-  - tjonnie-li
-  author_count: 1805
-  collaboration: true
-  links:
-  - label: arXiv
-    url: https://arxiv.org/abs/2608.23477
-  - label: INSPIRE
-    url: https://inspirehep.net/literature/3195428
-  collaborations:
-  - LIGO Scientific
-  - VIRGO
-  - KAGRA
+  - label: Link
+    url: https://openalex.org/W7238711206
 - include: true
   highlight: false
   title: Modified Bryson-Frazier Smoothing and Hyperparameter Learning for Temporal Gaussian Process Regression
@@ -161,10 +398,10 @@ items:
   - '**Brecht Evens**'
   - '**Tjonnie G. F. Li**'
   - Frederik De Ceuster
-  venue: arXiv (Cornell University) (2026)
+  venue: Proceedings of Machine Learning Research, 25 (2026)
   year: 2026
-  date: '2026-08-18'
-  type: preprint
+  date: '2026-08-21'
+  type: conference
   arxiv: '2608.17595'
   url: https://openalex.org/W7203792603
   key: arxiv:2608.17595
@@ -212,63 +449,6 @@ items:
   - The LIGO Scientific Collaboration, the Virgo Collaboration, and the KAGRA Collaboration
 - include: true
   highlight: false
-  title: 'GW240925 and GW250207: Astrophysical Calibration of Gravitational Wave Detectors'
-  authors:
-  - A. G. Abac et al. (incl. **T. G. F. Li**, **M. Wils**, **I. C. F. Wong**)
-  venue: Physical Review Letters 137, 071401 (2026)
-  year: 2026
-  date: '2026-08-13'
-  type: journal
-  doi: 10.1103/gzrj-mwv3
-  arxiv: '2605.11703'
-  url: http://inspirehep.net/record/3154837
-  key: doi:10.1103/gzrj-mwv3
-  source: orcid
-  members:
-  - isaac-wong
-  - milan-wils
-  - tjonnie-li
-  author_count: 1840
-  collaboration: true
-  links:
-  - label: DOI
-    url: https://doi.org/10.1103/gzrj-mwv3
-  - label: arXiv
-    url: https://arxiv.org/abs/2605.11703
-  - label: INSPIRE
-    url: https://inspirehep.net/literature/3154837
-  collaborations:
-  - LIGO Scientific Collaboration, Virgo Collaboration, and KAGRA Collaboration
-- include: true
-  highlight: false
-  title: Constraints on ultralight bosons from merging binary and remnant black holes observed during the second and third
-    parts of the fourth LIGO-Virgo-KAGRA observing run
-  authors:
-  - A.G. Abac et al. (incl. **T.G.F. Li**, **M. Wils**, **I.C.F. Wong**)
-  venue: arXiv:2608.11620
-  year: 2026
-  date: '2026-08-12'
-  type: preprint
-  arxiv: '2608.11620'
-  key: arxiv:2608.11620
-  source: inspire
-  members:
-  - isaac-wong
-  - milan-wils
-  - tjonnie-li
-  author_count: 1819
-  collaboration: true
-  links:
-  - label: arXiv
-    url: https://arxiv.org/abs/2608.11620
-  - label: INSPIRE
-    url: https://inspirehep.net/literature/3190356
-  collaborations:
-  - LIGO Scientific
-  - VIRGO
-  - KAGRA
-- include: true
-  highlight: false
   title: Advanced Virgo during the LIGO-Virgo-KAGRA fourth observing run
   authors:
   - F. Acernese et al. (incl. **T.G.F. Li**, **M. Wils**, **I.C.F. Wong**)
@@ -277,13 +457,14 @@ items:
   date: '2026-07-29'
   type: preprint
   arxiv: '2607.26872'
+  url: https://openalex.org/W7171813713
   key: arxiv:2607.26872
   source: inspire
   members:
   - isaac-wong
   - milan-wils
   - tjonnie-li
-  author_count: 548
+  author_count: 561
   collaboration: true
   links:
   - label: arXiv
@@ -362,7 +543,6 @@ items:
   date: '2026-07-19'
   type: preprint
   arxiv: '2607.17439'
-  url: https://openalex.org/W7169880944
   key: arxiv:2607.17439
   source: inspire
   members:
@@ -375,6 +555,36 @@ items:
     url: https://arxiv.org/abs/2607.17439
   - label: INSPIRE
     url: https://inspirehep.net/literature/3181886
+- include: true
+  highlight: false
+  title: 'GWTC-4.0: Population Properties of Merging Compact Binaries'
+  authors:
+  - A. G. Abac et al. (incl. **T. G. F. Li**, **A. Offermans**, **M. Wils**, **I. C. F. Wong**)
+  venue: The Astrophysical Journal Letters 1005, L51 (2026)
+  year: 2026
+  date: '2026-07-10'
+  type: journal
+  doi: 10.3847/2041-8213/ae771e
+  arxiv: '2508.18083'
+  url: http://inspirehep.net/record/2963711
+  key: doi:10.3847/2041-8213/ae771e
+  source: orcid
+  members:
+  - arthur-offermans
+  - isaac-wong
+  - milan-wils
+  - tjonnie-li
+  author_count: 1806
+  collaboration: true
+  links:
+  - label: DOI
+    url: https://doi.org/10.3847/2041-8213/ae771e
+  - label: arXiv
+    url: https://arxiv.org/abs/2508.18083
+  - label: INSPIRE
+    url: https://inspirehep.net/literature/2963711
+  collaborations:
+  - The LIGO Scientific Collaboration, The Virgo Collaboration, and The KAGRA Collaboration
 - include: true
   highlight: false
   title: Narrowband Searches for Continuous Gravitational Waves from known Pulsars in the First Two Parts of the Fourth LIGO–Virgo–KAGRA
@@ -407,42 +617,12 @@ items:
   - The LIGO Scientific Collaboration, the Virgo Collaboration, and the KAGRA Collaboration
 - include: true
   highlight: false
-  title: 'GWTC-4.0: Population Properties of Merging Compact Binaries'
-  authors:
-  - A. G. Abac et al. (incl. **T. G. F. Li**, **A. Offermans**, **M. Wils**, **I. C. F. Wong**)
-  venue: The Astrophysical Journal Letters 1005, L51 (2026)
-  year: 2026
-  date: '2026-07-03'
-  type: journal
-  doi: 10.3847/2041-8213/ae771e
-  arxiv: '2508.18083'
-  url: http://inspirehep.net/record/2963711
-  key: doi:10.3847/2041-8213/ae771e
-  source: orcid
-  members:
-  - arthur-offermans
-  - isaac-wong
-  - milan-wils
-  - tjonnie-li
-  author_count: 1806
-  collaboration: true
-  links:
-  - label: DOI
-    url: https://doi.org/10.3847/2041-8213/ae771e
-  - label: arXiv
-    url: https://arxiv.org/abs/2508.18083
-  - label: INSPIRE
-    url: https://inspirehep.net/literature/2963711
-  collaborations:
-  - The LIGO Scientific Collaboration, The Virgo Collaboration, and The KAGRA Collaboration
-- include: true
-  highlight: false
   title: Constraints on Gravitational Waves from the 2024 Vela Pulsar Glitch
   authors:
   - A. G. Abac et al. (incl. **T. G. F. Li**, **M. Wils**, **I. C. F. Wong**)
   venue: The Astrophysical Journal 1005, 12 (2026)
   year: 2026
-  date: '2026-06-19'
+  date: '2026-07-01'
   type: journal
   doi: 10.3847/1538-4357/ae63bc
   arxiv: '2512.17990'
@@ -464,35 +644,6 @@ items:
     url: https://inspirehep.net/literature/3094760
   collaborations:
   - (The LIGO Scientific Collaboration, the Virgo Collaboration, and the KAGRA Collaboration)
-- include: true
-  highlight: false
-  title: 'GW230814: Investigation of a Loud Gravitational-wave Signal Observed with a Single Detector'
-  authors:
-  - A. G. Abac et al. (incl. **T. G. F. Li**, **M. Wils**, **I. C. F. Wong**)
-  venue: The Astrophysical Journal Letters 1004, L23 (2026)
-  year: 2026
-  date: '2026-06-18'
-  type: journal
-  doi: 10.3847/2041-8213/ae2ad3
-  arxiv: '2509.07348'
-  url: http://inspirehep.net/record/2968116
-  key: doi:10.3847/2041-8213/ae2ad3
-  source: orcid
-  members:
-  - isaac-wong
-  - milan-wils
-  - tjonnie-li
-  author_count: 1783
-  collaboration: true
-  links:
-  - label: DOI
-    url: https://doi.org/10.3847/2041-8213/ae2ad3
-  - label: arXiv
-    url: https://arxiv.org/abs/2509.07348
-  - label: INSPIRE
-    url: https://inspirehep.net/literature/2968116
-  collaborations:
-  - The LIGO Scientific Collaboration, the Virgo Collaboration, and the KAGRA Collaboration
 - include: true
   highlight: false
   title: Open Data from LIGO, Virgo, and KAGRA through the Second Part of the Fourth Observing Run
@@ -658,38 +809,6 @@ items:
   - KAGRA
 - include: true
   highlight: false
-  title: Deep Search for Joint Sources of Gravitational Waves and High-energy Neutrinos with IceCube during the Third Observing
-    Run of LIGO and Virgo
-  authors:
-  - R. Abbasi et al. (incl. **T. G. F. Li**, **A. Offermans**, **M. Wils**, **I. C. F. Wong**)
-  venue: The Astrophysical Journal 1003, 41 (2026)
-  year: 2026
-  date: '2026-05-13'
-  type: journal
-  doi: 10.3847/1538-4357/ae4e1b
-  arxiv: '2601.07595'
-  url: http://inspirehep.net/record/3103348
-  key: doi:10.3847/1538-4357/ae4e1b
-  source: orcid
-  members:
-  - arthur-offermans
-  - isaac-wong
-  - milan-wils
-  - tjonnie-li
-  author_count: 2207
-  collaboration: true
-  links:
-  - label: DOI
-    url: https://doi.org/10.3847/1538-4357/ae4e1b
-  - label: arXiv
-    url: https://arxiv.org/abs/2601.07595
-  - label: INSPIRE
-    url: https://inspirehep.net/literature/3103348
-  collaborations:
-  - (The IceCube Collaboration)
-  - (The LIGO Scientific Collaboration, The Virgo Collaboration, and The KAGRA Collaboration)
-- include: true
-  highlight: false
   title: Searches for Binary Mergers with Sub-solar Mass Components in Data from the First Part of LIGO--Virgo--KAGRA's Fourth
     Observing Run
   authors:
@@ -716,36 +835,6 @@ items:
   - LIGO Scientific
   - VIRGO
   - KAGRA
-- include: true
-  highlight: false
-  title: The Science of the Einstein Telescope
-  authors:
-  - Adrian Abac et al. (incl. **Francesco Cireddu**, **T.G.F. Li**, **Milan Wils**, **Isaac C.F. Wong**)
-  venue: Journal of Cosmology and Astroparticle Physics 2026, 081 (2026)
-  year: 2026
-  date: '2026-03-26'
-  type: journal
-  doi: 10.1088/1475-7516/2026/03/081
-  arxiv: '2503.12263'
-  url: http://inspirehep.net/record/2901213
-  key: doi:10.1088/1475-7516/2026/03/081
-  source: orcid
-  members:
-  - francesco-cireddu
-  - isaac-wong
-  - milan-wils
-  - tjonnie-li
-  author_count: 490
-  collaboration: true
-  links:
-  - label: DOI
-    url: https://doi.org/10.1088/1475-7516/2026/03/081
-  - label: arXiv
-    url: https://arxiv.org/abs/2503.12263
-  - label: INSPIRE
-    url: https://inspirehep.net/literature/2901213
-  collaborations:
-  - The Einstein Telescope collaboration
 - include: true
   highlight: false
   title: Advanced Virgo Plus for O5 -- Design Report Overview
@@ -882,6 +971,36 @@ items:
   - KAGRA
 - include: true
   highlight: false
+  title: The Science of the Einstein Telescope
+  authors:
+  - Adrian Abac et al. (incl. **Francesco Cireddu**, **T.G.F. Li**, **Milan Wils**, **Isaac C.F. Wong**)
+  venue: Journal of Cosmology and Astroparticle Physics 2026, 081 (2026)
+  year: 2026
+  date: 2026-03
+  type: journal
+  doi: 10.1088/1475-7516/2026/03/081
+  arxiv: '2503.12263'
+  url: http://inspirehep.net/record/2901213
+  key: doi:10.1088/1475-7516/2026/03/081
+  source: orcid
+  members:
+  - francesco-cireddu
+  - isaac-wong
+  - milan-wils
+  - tjonnie-li
+  author_count: 490
+  collaboration: true
+  links:
+  - label: DOI
+    url: https://doi.org/10.1088/1475-7516/2026/03/081
+  - label: arXiv
+    url: https://arxiv.org/abs/2503.12263
+  - label: INSPIRE
+    url: https://inspirehep.net/literature/2901213
+  collaborations:
+  - The Einstein Telescope collaboration
+- include: true
+  highlight: false
   title: Black Hole Spectroscopy and Tests of General Relativity with GW250114
   authors:
   - A. G. Abac et al. (incl. **T. G. F. Li**, **M. Wils**, **I. C. F. Wong**)
@@ -911,6 +1030,63 @@ items:
   - The LIGO Scientific Collaboration, The Virgo Collaboration, and The KAGRA Collaboration
 - include: true
   highlight: false
+  title: Initial Value Problem Uncertainty Propagation
+  authors:
+  - Mathias Van Gompel
+  - '**Tom Colemont**'
+  - '**Tjonnie G. F. Li**'
+  - Johan A. K. Suykens
+  - Frederik De Ceuster
+  venue: Proceedings of Machine Learning Research, 198 (2026)
+  year: 2026
+  date: '2026-01-01'
+  type: conference
+  url: https://openalex.org/W7238589693
+  key: title:initial-value-problem-uncertainty-propagation
+  source: openalex
+  members:
+  - tjonnie-li
+  - tom-colemont
+  author_count: 5
+  collaboration: false
+  links:
+  - label: Link
+    url: https://openalex.org/W7238589693
+- include: true
+  highlight: false
+  title: Updated upper limits on the isotropic gravitational-wave background from the LIGO, Virgo, and KAGRA fourth observing
+    run through April 2025
+  authors:
+  - A.G. Abac et al. (incl. **T.G.F. Li**, **M. Wils**, **I.C.F. Wong**)
+  venue: Phys.Rev.D 114, 124031 (2026)
+  year: 2026
+  date: '2026'
+  type: journal
+  doi: 10.1103/fvk7-qcjr
+  arxiv: '2608.23477'
+  url: http://inspirehep.net/record/3195428
+  key: doi:10.1103/fvk7-qcjr
+  source: inspire
+  members:
+  - isaac-wong
+  - milan-wils
+  - tjonnie-li
+  author_count: 1807
+  collaboration: true
+  links:
+  - label: DOI
+    url: https://doi.org/10.1103/fvk7-qcjr
+  - label: arXiv
+    url: https://arxiv.org/abs/2608.23477
+  - label: INSPIRE
+    url: https://inspirehep.net/literature/3195428
+  collaborations:
+  - LIGO Scientific Collaboration, the Virgo Collaboration,
+  - KAGRA
+  - Virgo
+  - LIGO Scientific
+- include: true
+  highlight: false
   title: Theoretical and Experimental Characterization of Cochlear-Implant Stimulation Artifacts in EEG Recordings
   authors:
   - '**Tom Colemont**'
@@ -936,8 +1112,8 @@ items:
   highlight: false
   title: Sub-torque-balance Upper Limits on Continuous Gravitational Waves from Scorpius X-1
   authors:
-  - A. G. Abac et al. (incl. **T. G. F. Li**, **M. Wils**, **I. C. F. Wong**)
-  venue: The Astrophysical Journal Letters 1010, L23 (2026)
+  - A.G. Abac et al. (incl. **T.G.F. Li**, **M. Wils**, **I.C.F. Wong**)
+  venue: Astrophys.J.Lett. 1010, L23 (2026)
   year: 2026
   date: '2026'
   type: journal
@@ -945,12 +1121,12 @@ items:
   arxiv: '2607.07765'
   url: http://inspirehep.net/record/3178804
   key: doi:10.3847/2041-8213/aea296
-  source: orcid
+  source: inspire
   members:
   - isaac-wong
   - milan-wils
   - tjonnie-li
-  author_count: 1838
+  author_count: 1834
   collaboration: true
   links:
   - label: DOI
@@ -960,10 +1136,10 @@ items:
   - label: INSPIRE
     url: https://inspirehep.net/literature/3178804
   collaborations:
-  - The LIGO Scientific Collaboration
-  - The Virgo Collaboration
-  - The KAGRA Collaboration
-  - Precision Ephemerides for Gravitational-Wave Searches (PEGS) Project
+  - LIGO Scientific
+  - VIRGO
+  - KAGRA
+  - PEGS
 - include: true
   highlight: false
   title: Searches for Continuous Gravitational Waves from Supernova Remnants in the First Part of the LIGO-Virgo-KAGRA Fourth
@@ -1178,7 +1354,7 @@ items:
   type: journal
   doi: 10.1103/1zg7-sd8v
   arxiv: '2606.19201'
-  url: https://openalex.org/W7212243642
+  url: http://inspirehep.net/record/3169589
   key: doi:10.1103/1zg7-sd8v
   source: inspire
   members:
@@ -1194,6 +1370,40 @@ items:
     url: https://arxiv.org/abs/2606.19201
   - label: INSPIRE
     url: https://inspirehep.net/literature/3169589
+- include: true
+  highlight: false
+  title: 'Good things always come in 3s: Trimodality in the binary black-hole chirp-mass distribution supports bimodal black-hole
+    formation'
+  authors:
+  - Reinhold Willcox
+  - Fabian R.N. Schneider
+  - Eva Laplace
+  - Philipp Podsiadlowski
+  - Kiril Maltsev
+  - Ilya Mandel
+  - Pablo Marchant
+  - Hugues Sana
+  - '**Tjonnie G.F. Li**'
+  - Thomas Hertog
+  venue: Astron.Astrophys. 714, A314 (2026)
+  year: 2026
+  date: '2026'
+  type: journal
+  doi: 10.1051/0004-6361/202557611
+  arxiv: '2510.07573'
+  key: doi:10.1051/0004-6361/202557611
+  source: inspire
+  members:
+  - tjonnie-li
+  author_count: 10
+  collaboration: false
+  links:
+  - label: DOI
+    url: https://doi.org/10.1051/0004-6361/202557611
+  - label: arXiv
+    url: https://arxiv.org/abs/2510.07573
+  - label: INSPIRE
+    url: https://inspirehep.net/literature/3065881
 - include: true
   highlight: false
   title: 'GWTC-4.0: Updating the Gravitational-Wave Transient Catalog with Observations from the First Part of the Fourth
@@ -1222,6 +1432,37 @@ items:
     url: https://arxiv.org/abs/2508.18082
   - label: INSPIRE
     url: https://inspirehep.net/literature/2963698
+  collaborations:
+  - LIGO Scientific
+  - VIRGO
+  - KAGRA
+- include: true
+  highlight: false
+  title: 'GWTC-4.0: Searches for Gravitational-wave Lensing Signatures'
+  authors:
+  - A.G. Abac et al. (incl. **T.G.F. Li**, **M. Wils**, **I.C.F. Wong**)
+  venue: Astrophys.J. 1011, 240 (2026)
+  year: 2026
+  date: '2026'
+  type: journal
+  doi: 10.3847/1538-4357/ae9744
+  arxiv: '2512.16347'
+  url: http://inspirehep.net/record/3094005
+  key: doi:10.3847/1538-4357/ae9744
+  source: inspire
+  members:
+  - isaac-wong
+  - milan-wils
+  - tjonnie-li
+  author_count: 1772
+  collaboration: true
+  links:
+  - label: DOI
+    url: https://doi.org/10.3847/1538-4357/ae9744
+  - label: arXiv
+    url: https://arxiv.org/abs/2512.16347
+  - label: INSPIRE
+    url: https://inspirehep.net/literature/3094005
   collaborations:
   - LIGO Scientific
   - VIRGO
@@ -1285,6 +1526,68 @@ items:
     url: https://arxiv.org/abs/2509.04348
   - label: INSPIRE
     url: https://inspirehep.net/literature/2966674
+  collaborations:
+  - LIGO Scientific
+  - Virgo
+  - KAGRA
+- include: true
+  highlight: false
+  title: 'GW240925 and GW250207: Astrophysical Calibration of Gravitational Wave Detectors'
+  authors:
+  - A.G. Abac et al. (incl. **T.G.F. Li**, **M. Wils**, **I.C.F. Wong**)
+  venue: Phys.Rev.Lett. 137, 071401 (2026)
+  year: 2026
+  date: '2026'
+  type: journal
+  doi: 10.1103/gzrj-mwv3
+  arxiv: '2605.11703'
+  url: http://inspirehep.net/record/3154837
+  key: doi:10.1103/gzrj-mwv3
+  source: inspire
+  members:
+  - isaac-wong
+  - milan-wils
+  - tjonnie-li
+  author_count: 1839
+  collaboration: true
+  links:
+  - label: DOI
+    url: https://doi.org/10.1103/gzrj-mwv3
+  - label: arXiv
+    url: https://arxiv.org/abs/2605.11703
+  - label: INSPIRE
+    url: https://inspirehep.net/literature/3154837
+  collaborations:
+  - LIGO Scientific
+  - Virgo
+  - KAGRA
+- include: true
+  highlight: false
+  title: 'GW230814: Investigation of a Loud Gravitational-wave Signal Observed with a Single Detector'
+  authors:
+  - A.G. Abac et al. (incl. **T.G. F. Li**, **M. Wils**, **I.C. F. Wong**)
+  venue: Astrophys.J.Lett. 1004, L23 (2026)
+  year: 2026
+  date: '2026'
+  type: journal
+  doi: 10.3847/2041-8213/ae2ad3
+  arxiv: '2509.07348'
+  url: http://inspirehep.net/record/2968116
+  key: doi:10.3847/2041-8213/ae2ad3
+  source: inspire
+  members:
+  - isaac-wong
+  - milan-wils
+  - tjonnie-li
+  author_count: 1782
+  collaboration: true
+  links:
+  - label: DOI
+    url: https://doi.org/10.3847/2041-8213/ae2ad3
+  - label: arXiv
+    url: https://arxiv.org/abs/2509.07348
+  - label: INSPIRE
+    url: https://inspirehep.net/literature/2968116
   collaborations:
   - LIGO Scientific
   - Virgo
@@ -1387,6 +1690,72 @@ items:
   - KAGRA
 - include: true
   highlight: false
+  title: Deep Search for Joint Sources of Gravitational Waves and High-energy Neutrinos with IceCube during the Third Observing
+    Run of LIGO and Virgo
+  authors:
+  - R. Abbasi et al. (incl. **T.G. F. Li**, **A. Offermans**, **M. Wils**, **I.C. F. Wong**)
+  venue: Astrophys.J. 1003, 41 (2026)
+  year: 2026
+  date: '2026'
+  type: journal
+  doi: 10.3847/1538-4357/ae4e1b
+  arxiv: '2601.07595'
+  url: http://inspirehep.net/record/3103348
+  key: doi:10.3847/1538-4357/ae4e1b
+  source: inspire
+  members:
+  - arthur-offermans
+  - isaac-wong
+  - milan-wils
+  - tjonnie-li
+  author_count: 2206
+  collaboration: true
+  links:
+  - label: DOI
+    url: https://doi.org/10.3847/1538-4357/ae4e1b
+  - label: arXiv
+    url: https://arxiv.org/abs/2601.07595
+  - label: INSPIRE
+    url: https://inspirehep.net/literature/3103348
+  collaborations:
+  - IceCube
+  - LIGO Scientific
+  - VIRGO
+  - KAGRA
+- include: true
+  highlight: false
+  title: Cosmological and High-Energy Physics Implications from Gravitational-Wave Background Searches in LIGO-Virgo-KAGRA’s
+    O1–O4a Runs
+  authors:
+  - A.G. Abac et al. (incl. **T.G.F. Li**, **M. Wils**, **I.C.F. Wong**)
+  venue: Phys.Rev.X 16, 041023 (2026)
+  year: 2026
+  date: '2026'
+  type: journal
+  doi: 10.1103/dlfv-z6m2
+  arxiv: '2510.26848'
+  url: http://inspirehep.net/record/3075635
+  key: doi:10.1103/dlfv-z6m2
+  source: inspire
+  members:
+  - isaac-wong
+  - milan-wils
+  - tjonnie-li
+  author_count: 1773
+  collaboration: true
+  links:
+  - label: DOI
+    url: https://doi.org/10.1103/dlfv-z6m2
+  - label: arXiv
+    url: https://arxiv.org/abs/2510.26848
+  - label: INSPIRE
+    url: https://inspirehep.net/literature/3075635
+  collaborations:
+  - KAGRA
+  - VIRGO
+  - LIGO Scientific
+- include: true
+  highlight: false
   title: Constraining initial orbital eccentricity of inspiral-dominated gravitational-wave events with an analytic approximant
   authors:
   - Hemantakumar Phurailatpam
@@ -1413,6 +1782,29 @@ items:
     url: https://arxiv.org/abs/2508.12697
   - label: INSPIRE
     url: https://inspirehep.net/literature/2961790
+- include: true
+  highlight: false
+  title: 'Choosing a generator for streaming Gaussian noise in gravitational-wave mock data: accuracy, cost and reproducibility'
+  authors:
+  - '**Isaac C. F. Wong**'
+  venue: Preprint
+  year: 2026
+  date: '2026'
+  type: preprint
+  doi: 10.48550/ARXIV.2611.01624
+  arxiv: '2611.01624'
+  url: https://arxiv.org/abs/2611.01624
+  key: doi:10.48550/arxiv.2611.01624
+  source: orcid
+  members:
+  - isaac-wong
+  author_count: 1
+  collaboration: false
+  links:
+  - label: arXiv
+    url: https://arxiv.org/abs/2611.01624
+  - label: INSPIRE
+    url: https://inspirehep.net/literature/3222241
 - include: true
   highlight: false
   title: All-sky search for long-duration gravitational-wave transients in the first part of the fourth LIGO-Virgo-KAGRA observing
@@ -1447,33 +1839,6 @@ items:
   - KAGRA
 - include: true
   highlight: false
-  title: 'GWTC-4.0: Searches for Gravitational-Wave Lensing Signatures'
-  authors:
-  - A.G. Abac et al. (incl. **T.G.F. Li**, **M. Wils**, **I.C.F. Wong**)
-  venue: arXiv:2512.16347
-  year: 2025
-  date: '2025-12-18'
-  type: preprint
-  arxiv: '2512.16347'
-  key: arxiv:2512.16347
-  source: inspire
-  members:
-  - isaac-wong
-  - milan-wils
-  - tjonnie-li
-  author_count: 1775
-  collaboration: true
-  links:
-  - label: arXiv
-    url: https://arxiv.org/abs/2512.16347
-  - label: INSPIRE
-    url: https://inspirehep.net/literature/3094005
-  collaborations:
-  - LIGO Scientific
-  - VIRGO
-  - KAGRA
-- include: true
-  highlight: false
   title: All-sky search for continuous gravitational-wave signals from unknown neutron stars in binary systems in the first
     part of the fourth LIGO-Virgo-KAGRA observing run
   authors:
@@ -1496,34 +1861,6 @@ items:
     url: https://arxiv.org/abs/2511.16863
   - label: INSPIRE
     url: https://inspirehep.net/literature/3085518
-  collaborations:
-  - LIGO Scientific
-  - VIRGO
-  - KAGRA
-- include: true
-  highlight: false
-  title: Cosmological and High Energy Physics implications from gravitational-wave background searches in LIGO-Virgo-KAGRA's
-    O1-O4a runs
-  authors:
-  - A.G. Abac et al. (incl. **T.G.F. Li**, **M. Wils**, **I.C.F. Wong**)
-  venue: arXiv:2510.26848
-  year: 2025
-  date: '2025-10-30'
-  type: preprint
-  arxiv: '2510.26848'
-  key: arxiv:2510.26848
-  source: inspire
-  members:
-  - isaac-wong
-  - milan-wils
-  - tjonnie-li
-  author_count: 1769
-  collaboration: true
-  links:
-  - label: arXiv
-    url: https://arxiv.org/abs/2510.26848
-  - label: INSPIRE
-    url: https://inspirehep.net/literature/3075635
   collaborations:
   - LIGO Scientific
   - VIRGO
@@ -1560,13 +1897,13 @@ items:
   - The LIGO Scientific Collaboration, the Virgo Collaboration, and the KAGRA Collaboration
 - include: true
   highlight: false
-  title: 'GW231123: A Binary Black Hole Merger with Total Mass 190–265 M ⊙'
+  title: 'GW231123: A Binary Black Hole Merger with Total Mass 190–265 M$_{⊙}$'
   authors:
-  - A. G. Abac et al. (incl. **M. Wils**, **I. C. F. Wong**)
-  venue: The Astrophysical Journal Letters 993, L25 (2025)
+  - Abac, A.G. et al. (incl. **Isaac C. F. Wong**, **Milan Wils**)
+  venue: Astrophys.J.Lett.
   year: 2025
   date: '2025-10-27'
-  type: journal
+  type: preprint
   doi: 10.3847/2041-8213/ae0c9c
   arxiv: '2507.08219'
   url: http://inspirehep.net/record/2944905
@@ -1575,7 +1912,7 @@ items:
   members:
   - isaac-wong
   - milan-wils
-  author_count: 1771
+  author_count: 1787
   collaboration: true
   links:
   - label: DOI
@@ -1584,37 +1921,6 @@ items:
     url: https://arxiv.org/abs/2507.08219
   - label: INSPIRE
     url: https://inspirehep.net/literature/2944905
-- include: true
-  highlight: false
-  title: 'Good things always come in 3s: trimodality in the binary black-hole chirp-mass distribution supports bimodal black-hole
-    formation'
-  authors:
-  - Reinhold Willcox
-  - Fabian R.N. Schneider
-  - Eva Laplace
-  - Philipp Podsiadlowski
-  - Kiril Maltsev
-  - Ilya Mandel
-  - Pablo Marchant
-  - Hugues Sana
-  - '**Tjonnie G.F. Li**'
-  - Thomas Hertog
-  venue: arXiv:2510.07573
-  year: 2025
-  date: '2025-10-08'
-  type: preprint
-  arxiv: '2510.07573'
-  key: arxiv:2510.07573
-  source: inspire
-  members:
-  - tjonnie-li
-  author_count: 10
-  collaboration: false
-  links:
-  - label: arXiv
-    url: https://arxiv.org/abs/2510.07573
-  - label: INSPIRE
-    url: https://inspirehep.net/literature/3065881
 - include: true
   highlight: false
   title: Bayesian Calibration of Gravitational-Wave Detectors Using Null Streams Without Waveform Assumptions
@@ -1671,35 +1977,6 @@ items:
     url: https://inspirehep.net/literature/2969386
 - include: true
   highlight: false
-  title: 'GW250114: Testing Hawking’s Area Law and the Kerr Nature of Black Holes'
-  authors:
-  - A. G. Abac et al. (incl. **T. G. F. Li**, **M. Wils**, **I. C. F. Wong**)
-  venue: Physical Review Letters 135, 111403 (2025)
-  year: 2025
-  date: '2025-09-10'
-  type: journal
-  doi: 10.1103/kw5g-d732
-  arxiv: '2509.08054'
-  url: http://inspirehep.net/record/2968387
-  key: doi:10.1103/kw5g-d732
-  source: orcid
-  members:
-  - isaac-wong
-  - milan-wils
-  - tjonnie-li
-  author_count: 1782
-  collaboration: true
-  links:
-  - label: DOI
-    url: https://doi.org/10.1103/kw5g-d732
-  - label: arXiv
-    url: https://arxiv.org/abs/2509.08054
-  - label: INSPIRE
-    url: https://inspirehep.net/literature/2968387
-  collaborations:
-  - LIGO Scientific, Virgo, and KAGRA Collaborations
-- include: true
-  highlight: false
   title: 'Complete Hamiltonian Framework of Relativistic Hierarchical Triple Systems: Capabilities and Limitations of Secular
     Perturbation Theory'
   authors:
@@ -1729,8 +2006,8 @@ items:
   authors:
   - Frederik De Ceuster
   - '**Tom Colemont**'
-  - '**T. G. F. Li**'
-  venue: Lirias (2025)
+  - '**Tjonnie G. F. Li**'
+  venue: Proceedings of Machine Learning Research, 131 (2025)
   year: 2025
   date: '2025-01-01'
   type: conference
@@ -1915,7 +2192,6 @@ items:
   date: '2025'
   type: journal
   doi: 10.1098/rsta.2024.0169
-  url: https://openalex.org/W4409343151
   key: doi:10.1098/rsta.2024.0169
   source: inspire
   members:
@@ -2069,7 +2345,6 @@ items:
   type: journal
   doi: 10.1103/PhysRevD.111.043036
   arxiv: '2410.20681'
-  url: https://openalex.org/W4407723389
   key: doi:10.1103/physrevd.111.043036
   source: inspire
   members:
@@ -2120,7 +2395,7 @@ items:
   type: journal
   doi: 10.3847/2041-8213/ae0c06
   arxiv: '2508.18080'
-  url: https://openalex.org/W4416020920
+  url: http://inspirehep.net/record/2963737
   key: doi:10.3847/2041-8213/ae0c06
   source: inspire
   members:
@@ -2141,6 +2416,37 @@ items:
   - LIGO Scientific
   - KAGRA
   - VIRGO
+- include: true
+  highlight: false
+  title: 'GW250114: Testing Hawking’s Area Law and the Kerr Nature of Black Holes'
+  authors:
+  - A.G. Abac et al. (incl. **T.G.F. Li**, **M. Wils**, **I.C.F. Wong**)
+  venue: Phys.Rev.Lett. 135, 111403 (2025)
+  year: 2025
+  date: '2025'
+  type: journal
+  doi: 10.1103/kw5g-d732
+  arxiv: '2509.08054'
+  url: http://inspirehep.net/record/2968387
+  key: doi:10.1103/kw5g-d732
+  source: inspire
+  members:
+  - isaac-wong
+  - milan-wils
+  - tjonnie-li
+  author_count: 1781
+  collaboration: true
+  links:
+  - label: DOI
+    url: https://doi.org/10.1103/kw5g-d732
+  - label: arXiv
+    url: https://arxiv.org/abs/2509.08054
+  - label: INSPIRE
+    url: https://inspirehep.net/literature/2968387
+  collaborations:
+  - LIGO Scientific
+  - Virgo
+  - KAGRA
 - include: true
   highlight: false
   title: Fundamental modes of rotating neutron stars with various degrees of differential rotation in dynamical spacetimes
@@ -2232,7 +2538,6 @@ items:
   date: '2024-11-19'
   type: preprint
   arxiv: '2411.12453'
-  url: https://openalex.org/W4404573908
   key: arxiv:2411.12453
   source: inspire
   members:
@@ -2245,94 +2550,6 @@ items:
     url: https://arxiv.org/abs/2411.12453
   - label: INSPIRE
     url: https://inspirehep.net/literature/2849950
-- include: true
-  highlight: false
-  title: Search for Eccentric Black Hole Coalescences during the Third Observing Run of LIGO and Virgo
-  authors:
-  - A. G. Abac et al. (incl. **T. G. F. Li**, **A. Offermans**, **M. Wils**, **I. C. F. Wong**)
-  venue: The Astrophysical Journal 973, 132 (2024)
-  year: 2024
-  date: '2024-09-26'
-  type: journal
-  doi: 10.3847/1538-4357/ad65ce
-  arxiv: '2308.03822'
-  url: http://inspirehep.net/record/2686392
-  key: doi:10.3847/1538-4357/ad65ce
-  source: orcid
-  members:
-  - arthur-offermans
-  - isaac-wong
-  - milan-wils
-  - tjonnie-li
-  author_count: 1774
-  collaboration: true
-  links:
-  - label: DOI
-    url: https://doi.org/10.3847/1538-4357/ad65ce
-  - label: arXiv
-    url: https://arxiv.org/abs/2308.03822
-  - label: INSPIRE
-    url: https://inspirehep.net/literature/2686392
-  collaborations:
-  - The LIGO Scientific Collaboration, the Virgo Collaboration, and the KAGRA Collaboration
-- include: true
-  highlight: false
-  title: Search for Gravitational-lensing Signatures in the Full Third Observing Run of the LIGO–Virgo Network
-  authors:
-  - R. Abbott et al. (incl. **T. G. F. Li**, **I. C. F. Wong**)
-  venue: The Astrophysical Journal 970, 191 (2024)
-  year: 2024
-  date: '2024-07-31'
-  type: journal
-  doi: 10.3847/1538-4357/ad3e83
-  arxiv: '2304.08393'
-  url: http://inspirehep.net/record/2651879
-  key: doi:10.3847/1538-4357/ad3e83
-  source: orcid
-  members:
-  - isaac-wong
-  - tjonnie-li
-  author_count: 1695
-  collaboration: true
-  links:
-  - label: DOI
-    url: https://doi.org/10.3847/1538-4357/ad3e83
-  - label: arXiv
-    url: https://arxiv.org/abs/2304.08393
-  - label: INSPIRE
-    url: https://inspirehep.net/literature/2651879
-  collaborations:
-  - The LIGO Scientific Collaboration, the Virgo Collaboration, and the KAGRA Collaboration
-- include: true
-  highlight: false
-  title: A Joint Fermi-GBM and Swift-BAT Analysis of Gravitational-wave Candidates from the Third Gravitational-wave Observing
-    Run
-  authors:
-  - C. Fletcher et al. (incl. **T. G. F. Li**, **I. C. F. Wong**)
-  venue: The Astrophysical Journal 964, 149 (2024)
-  year: 2024
-  date: '2024-03-27'
-  type: journal
-  doi: 10.3847/1538-4357/ad1eed
-  arxiv: '2308.13666'
-  url: http://inspirehep.net/record/2691454
-  key: doi:10.3847/1538-4357/ad1eed
-  source: orcid
-  members:
-  - isaac-wong
-  - tjonnie-li
-  author_count: 1696
-  collaboration: true
-  links:
-  - label: DOI
-    url: https://doi.org/10.3847/1538-4357/ad1eed
-  - label: arXiv
-    url: https://arxiv.org/abs/2308.13666
-  - label: INSPIRE
-    url: https://inspirehep.net/literature/2691454
-  collaborations:
-  - Fermi Gamma-Ray Burst Monitor Team
-  - The LIGO Scientific Collaboration, the Virgo Collaboration, and the KAGRA Collaboration
 - include: true
   highlight: false
   title: Ultralight vector dark matter search using data from the KAGRA O3GK run
@@ -2392,6 +2609,68 @@ items:
     url: https://arxiv.org/abs/2210.10931
   - label: INSPIRE
     url: https://inspirehep.net/literature/2168155
+  collaborations:
+  - LIGO Scientific
+  - KAGRA
+  - VIRGO
+- include: true
+  highlight: false
+  title: Search for Gravitational-lensing Signatures in the Full Third Observing Run of the LIGO–Virgo Network
+  authors:
+  - R. Abbott et al. (incl. **T.G. F. Li**, **I.C. F. Wong**)
+  venue: Astrophys.J. 970, 191 (2024)
+  year: 2024
+  date: '2024'
+  type: journal
+  doi: 10.3847/1538-4357/ad3e83
+  arxiv: '2304.08393'
+  url: http://inspirehep.net/record/2651879
+  key: doi:10.3847/1538-4357/ad3e83
+  source: inspire
+  members:
+  - isaac-wong
+  - tjonnie-li
+  author_count: 1694
+  collaboration: true
+  links:
+  - label: DOI
+    url: https://doi.org/10.3847/1538-4357/ad3e83
+  - label: arXiv
+    url: https://arxiv.org/abs/2304.08393
+  - label: INSPIRE
+    url: https://inspirehep.net/literature/2651879
+  collaborations:
+  - LIGO Scientific
+  - KAGRA
+  - VIRGO
+- include: true
+  highlight: false
+  title: Search for Eccentric Black Hole Coalescences during the Third Observing Run of LIGO and Virgo
+  authors:
+  - A.G. Abac et al. (incl. **T.G. F. Li**, **A. Offermans**, **M. Wils**, **I.C. F. Wong**)
+  venue: Astrophys.J. 973, 132 (2024)
+  year: 2024
+  date: '2024'
+  type: journal
+  doi: 10.3847/1538-4357/ad65ce
+  arxiv: '2308.03822'
+  url: http://inspirehep.net/record/2686392
+  key: doi:10.3847/1538-4357/ad65ce
+  source: inspire
+  members:
+  - arthur-offermans
+  - isaac-wong
+  - milan-wils
+  - tjonnie-li
+  author_count: 1773
+  collaboration: true
+  links:
+  - label: DOI
+    url: https://doi.org/10.3847/1538-4357/ad65ce
+  - label: arXiv
+    url: https://arxiv.org/abs/2308.03822
+  - label: INSPIRE
+    url: https://inspirehep.net/literature/2686392
   collaborations:
   - LIGO Scientific
   - KAGRA
@@ -2587,7 +2866,6 @@ items:
   type: journal
   doi: 10.3847/1538-4357/ad7825
   arxiv: '2407.16017'
-  url: https://openalex.org/W4403877930
   key: doi:10.3847/1538-4357/ad7825
   source: inspire
   members:
@@ -2703,6 +2981,38 @@ items:
   - LIGO Scientific
   - KAGRA
   - VIRGO
+- include: true
+  highlight: false
+  title: A Joint Fermi-GBM and Swift-BAT Analysis of Gravitational-wave Candidates from the Third Gravitational-wave Observing
+    Run
+  authors:
+  - C. Fletcher et al. (incl. **T.G. F. Li**, **I.C. F. Wong**)
+  venue: Astrophys.J. 964, 149 (2024)
+  year: 2024
+  date: '2024'
+  type: journal
+  doi: 10.3847/1538-4357/ad1eed
+  arxiv: '2308.13666'
+  url: http://inspirehep.net/record/2691454
+  key: doi:10.3847/1538-4357/ad1eed
+  source: inspire
+  members:
+  - isaac-wong
+  - tjonnie-li
+  author_count: 1694
+  collaboration: true
+  links:
+  - label: DOI
+    url: https://doi.org/10.3847/1538-4357/ad1eed
+  - label: arXiv
+    url: https://arxiv.org/abs/2308.13666
+  - label: INSPIRE
+    url: https://inspirehep.net/literature/2691454
+  collaborations:
+  - Fermi Gamma-Ray Burst Monitor Team
+  - LIGO Scientific
+  - Virgo
+  - KAGRA
 - include: true
   highlight: false
   title: 'Cosmic Explorer: A Submission to the NSF MPSAC ngGW Subcommittee'
@@ -2823,6 +3133,7 @@ items:
   type: journal
   doi: 10.1093/mnras/stad588
   arxiv: '2212.01477'
+  url: https://openalex.org/W4322739600
   key: doi:10.1093/mnras/stad588
   source: inspire
   members:
